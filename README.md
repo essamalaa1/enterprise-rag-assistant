@@ -80,3 +80,6 @@ The current metrics suggest that while the system is successfully finding some r
 1. **Change the Embedding Model:** `all-MiniLM-L6-v2` is fast but very small. Upgrading to a more robust model like `BAAI/bge-large-en-v1.5` or `nomic-ai/nomic-embed-text-v1.5` could dramatically improve initial retrieval accuracy.
 2. **Implement a Cross-Encoder (Reranker):** Since the keywords *are* being found but ranked poorly, fetching more documents initially (e.g., `k=20`) and then passing them through a Cross-Encoder (like `cross-encoder/ms-marco-MiniLM-L-6-v2`) to re-score and re-rank the top 5 for the LLM could significantly boost MRR and NDCG.
 3. **Adjust Chunking Strategy:** The current `chunk_size=500` with `chunk_overlap=200` might be breaking apart context too aggressively. Experimenting with semantic chunking or larger chunk sizes (e.g., 1000/200) might preserve more context for the embedding model.
+
+## 🎓 Acknowledgments
+The document files used in the `knowledge-base` and the test data utilized for the evaluation framework (`RAG_Eval.ipynb`) were sourced from Ed Donner's educational courses.
