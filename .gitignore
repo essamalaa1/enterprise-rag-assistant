@@ -1,3 +1,5 @@
 .venv
 vector_db
 evaluation/__pycache__/
+evaluation/__pycache__/eval.cpython-311.pyc
+evaluation/__pycache__/test.cpython-311.pyc
